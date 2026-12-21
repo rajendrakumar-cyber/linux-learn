@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=WiFi Watch
+Comment=Lightweight WiFi and internet disconnect watcher with desktop alerts
+Exec=/path/to/wifi_watch.sh
+Terminal=false
+X-GNOME-Autostart-enabled=true
+StartupNotify=false
